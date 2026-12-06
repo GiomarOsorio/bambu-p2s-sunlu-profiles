@@ -46,6 +46,8 @@ Los nombres de los perfiles estan en ingles. Esta tabla te ayuda a identificar c
 | SUNLU PLA Wood - Base | Base PLA Madera (plantilla) |
 | SUNLU PLA Marble | PLA Marmol |
 | Overture PETG - Gold | Dorado (Overture) |
+| Overture PLA Matte - Gray | Gris PLA Matte (Overture) |
+| Overture PLA Matte - Base | Base PLA Matte Overture (plantilla) |
 | Sovol PETG Translucent - Christmas Green | Verde Navidad translucido (Sovol) |
 
 ---
