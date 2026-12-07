@@ -63,7 +63,7 @@
         "1"
     ],
     "enable_pressure_advance": [
-        "0"
+        "1"
     ],
     "eng_plate_temp": [
         "0"
@@ -325,7 +325,7 @@
         "0"
     ],
     "pressure_advance": [
-        "0.02"
+        "0.024"
     ],
     "reduce_fan_stop_start_freq": [
         "1"
