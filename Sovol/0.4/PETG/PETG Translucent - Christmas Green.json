@@ -45,7 +45,7 @@
     "1"
   ],
   "pressure_advance": [
-    "0.015"
+    "0.041"
   ],
   "activate_air_filtration": [
     "0"
@@ -183,7 +183,7 @@
     "1"
   ],
   "filament_flow_ratio": [
-    "1.000",
+    "0.960175",
     "0.96"
   ],
   "filament_flush_temp": [
