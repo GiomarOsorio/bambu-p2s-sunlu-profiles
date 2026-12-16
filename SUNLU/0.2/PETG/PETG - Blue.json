@@ -6,7 +6,7 @@
   "filament_settings_id": [
     "SUNLU PETG - Blue 0.2"
   ],
-  "description": "",
+  "description": "Ironing: 20% flow, 20 mm/s",
   "from": "User",
   "inherits": "",
   "include": [],
@@ -45,7 +45,7 @@
     "1"
   ],
   "pressure_advance": [
-    "0.046"
+    "0.064"
   ],
   "activate_air_filtration": [
     "0"

@@ -14,9 +14,13 @@ otherwise.
 
 ## SUNLU PETG (0.2 nozzle)
 
-No values yet. On 2026-12-15 all SUNLU PETG 0.2 colors were deleted to recalibrate
-from scratch on the GEN2 0.2 base. The old White (25% / 20 mm/s) and Black
-(27% / 10 mm/s) values belonged to the deleted profiles and are kept only in git history.
+Recalibrated from scratch on the GEN2 0.2 base (reset 2026-12-15). The old White
+(25% / 20 mm/s) and Black (27% / 10 mm/s) values belonged to the deleted profiles and are
+kept only in git history.
+
+| Color | Flow | Speed | Notes |
+|-------|------|-------|-------|
+| Blue | 20% | 20 mm/s | spacing 0.15mm, inset 0.11mm — measured 2026-12-16 after 270 °C / flow 0.96 / PA 0.064 / MVS 2 |
 
 ## SUNLU PETG (0.4 nozzle)
 
