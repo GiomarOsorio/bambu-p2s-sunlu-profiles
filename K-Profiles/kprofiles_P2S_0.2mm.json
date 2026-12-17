@@ -13,6 +13,14 @@
       "extruder_id": 0
     },
     {
+      "name": "SUNLU PETG White 0.2",
+      "k_value": "0.02",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
       "name": "SUNLU PETG HS Matte Orange 0.2",
       "k_value": "0.046",
       "filament_id": "SUN22003",
