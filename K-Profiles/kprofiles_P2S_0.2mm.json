@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "exported_at": "2026-12-17T00:00:00Z",
+  "printer": "P2S",
+  "nozzle_diameter": "0.2",
+  "profiles": [
+    {
+      "name": "SUNLU PETG Blue 0.2",
+      "k_value": "0.064",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG HS Matte Orange 0.2",
+      "k_value": "0.046",
+      "filament_id": "SUN22003",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "Sovol PETG Translucent Christmas Green 0.2",
+      "k_value": "0.049",
+      "filament_id": "GFG99",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    }
+  ]
+}
