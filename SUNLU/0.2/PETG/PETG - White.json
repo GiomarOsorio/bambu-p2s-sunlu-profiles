@@ -6,7 +6,7 @@
   "filament_settings_id": [
     "SUNLU PETG - White 0.2"
   ],
-  "description": "",
+  "description": "Ironing: 25% flow, 20 mm/s",
   "from": "User",
   "inherits": "",
   "include": [],
@@ -45,7 +45,7 @@
     "1"
   ],
   "pressure_advance": [
-    "0.02"
+    "0.061"
   ],
   "activate_air_filtration": [
     "0"
@@ -183,7 +183,7 @@
     "1"
   ],
   "filament_flow_ratio": [
-    "0.932331",
+    "0.90",
     "0.95"
   ],
   "filament_flush_temp": [
@@ -206,8 +206,8 @@
     "nil"
   ],
   "filament_max_volumetric_speed": [
-    "2",
-    "2.5"
+    "1.0",
+    "1.0"
   ],
   "filament_minimal_purge_on_wipe_tower": [
     "15"
@@ -394,12 +394,12 @@
     "0"
   ],
   "nozzle_temperature": [
-    "270",
-    "270"
+    "265",
+    "265"
   ],
   "nozzle_temperature_initial_layer": [
-    "270",
-    "270"
+    "265",
+    "265"
   ],
   "nozzle_temperature_range_high": [
     "270"

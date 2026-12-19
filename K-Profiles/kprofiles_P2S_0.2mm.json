@@ -13,8 +13,104 @@
       "extruder_id": 0
     },
     {
+      "name": "SUNLU PETG Black 0.2",
+      "k_value": "0.06",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Ceramic 0.2",
+      "k_value": "0.061",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Cherry Red 0.2",
+      "k_value": "0.090",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Chocolate 0.2",
+      "k_value": "0.131",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Gray 0.2",
+      "k_value": "0.130",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Lemon Yellow 0.2",
+      "k_value": "0.120",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Pink 0.2",
+      "k_value": "0.131",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Purple 0.2",
+      "k_value": "0.124",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Red 0.2",
+      "k_value": "0.090",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Sakura Pink 0.2",
+      "k_value": "0.131",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Skin Beige 0.2",
+      "k_value": "0.119",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
       "name": "SUNLU PETG White 0.2",
-      "k_value": "0.02",
+      "k_value": "0.061",
+      "filament_id": "SUN22001",
+      "nozzle_id": "HS00-0.2",
+      "nozzle_diameter": "0.2",
+      "extruder_id": 0
+    },
+    {
+      "name": "SUNLU PETG Yellow 0.2",
+      "k_value": "0.120",
       "filament_id": "SUN22001",
       "nozzle_id": "HS00-0.2",
       "nozzle_diameter": "0.2",
